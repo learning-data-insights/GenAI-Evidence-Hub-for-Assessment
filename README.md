@@ -1,34 +1,34 @@
 # GenAI Evidence Hub
 
-The GenAI Evidence Hub is a structured literature review of recent research into using Generative AI in automated scoring, item generation, and formative feedback. For more information about the study, see the pre-registration at https://osf.io/ar3yg/overview.
+The GenAI Evidence Hub is a structured literature review of recent research into using Generative AI in automated scoring, item generation, and formative feedback. For more information about the study, see the pre-registration at https://doi.org/10.17605/OSF.IO/AR3YG.
 
-This repository houses the project's public deliverables: protocol documents, coding materials, the annotated dataset, templates, and reports.
+This repository houses the project's public deliverables: protocol documents, coding materials, coded datasets, research tools, and reports.
 
 - **Project website:** https://www.learningdatainsights.com/our-projects/genai-evidence-hub
-- **Pre-registration (OSF):** https://osf.io/ar3yg/overview
+- **Pre-registration (OSF):** https://doi.org/10.17605/OSF.IO/AR3YG
+- **Repository DOI:** https://doi.org/10.5281/zenodo.24168291
 - **Conducted by:** Learning Data Insights (LDI)
 
 ## Start here
 
 | If you want to... | Go to |
 |---|---|
-| Understand how the study was conducted, start to finish | [`workflow/`](workflow/) |
-| See which papers were included and why | [`protocol/`](protocol/) |
-| Learn how papers were coded | [`training/`](training/) |
-| Use or adapt our coding sheet templates | [`templates/`](templates/) |
-| Explore or reuse the annotated dataset | [`data/`](data/) |
+| Understand how the study was conducted, start to finish | [`docs/`](docs/) |
+| See which papers were included and why | [`docs/`](docs/) and [`data/`](data/) |
+| Learn how papers were coded | [`docs/`](docs/) |
+| Use or adapt our coding sheet templates | [`docs/`](docs/) |
+| Explore or reuse the coded dataset | [`data/`](data/) |
+| Use our paper screening and inter-rater reliability tools | [`apps/`](apps/) |
 | Read findings and practical guidance | [`reports/`](reports/) |
 
 ## Document map
 
 | Folder | Contents | Status |
 |---|---|---|
-| [`workflow/`](workflow/) | Study workflow covering planning, identification, screening and verification, coding, data preparation, analysis, and reporting | Published |
-| [`protocol/`](protocol/) | Selection (eligibility) criteria; links to the OSF pre-registration | Published |
-| [`training/`](training/) | Training manual and codebook for coders | Forthcoming |
-| [`templates/`](templates/) | Reusable templates (e.g., coding sheet templates and changelogs) | Published |
-| [`data/`](data/) | Final, annotated coding sheet | Forthcoming |
-| [`reports/`](reports/) | Reports, white papers, and practical guidance for schools, EdTech developers, and measurement researchers | Draft |
+| [`docs/`](docs/) | Study workflow, selection criteria, paper flow diagram, training manual, codebook definitions, coding sheet templates, and changelogs; links to the OSF pre-registration | Partially published; training manual, codebook definitions, and paper flow diagram forthcoming |
+| [`data/`](data/) | Coded datasets (paper level and research-question level), data dictionary and field lists, and the screening record of all identified papers | Partially published; paper-level coding available, others forthcoming |
+| [`apps/`](apps/) | triageQ (LLM paper selection tool) and the IRR Calculator, with white papers | Published; IRR Calculator white paper forthcoming |
+| [`reports/`](reports/) | Practitioner report, IRAISE short paper, and the overall synthesis report | Partially published; synthesis report forthcoming |
 
 ## Repository structure
 
@@ -37,13 +37,10 @@ genai-evidence-hub/
 ├── README.md
 ├── LICENSE                 # CC BY 4.0
 ├── CITATION.cff            # Enables GitHub's "Cite this repository"
-├── workflow/
-├── protocol/
-├── training/
-├── templates/
+├── docs/
 ├── data/
-│   ├── coding-sheet/
-│   └── changelog/
+│   └── coding-sheet/
+├── apps/
 └── reports/
 ```
 
@@ -55,17 +52,16 @@ The review covers research on generative AI in three areas of educational assess
 2. **Item generation**
 3. **Formative feedback**
 
-Research date window: papers published after 2020 and written in January 2023 or later. Full eligibility criteria are in [`protocol/`](protocol/) and the OSF pre-registration.
+Research date window: papers published after 2020 and written in January 2023 or later. Full eligibility criteria are in [`docs/`](docs/) and the OSF pre-registration.
 
 ## Versioning
 
-Version numbers apply only to the **coding sheet** and its changelogs (see [`data/`](data/)). Other documents are not versioned individually; refer to each document's date and front matter.
+Version numbers apply only to the **coding sheet** (see [`data/`](data/)). Other documents are not versioned individually; refer to each document's date and front matter.
 
 ## Related resources
 
 - [Evidence Hub Repository](https://aievidencehub.org)
 - [Zotero library](https://www.zotero.org/groups/5536035/genai_evidence_hub_working_group/collections/MXYUPWKC/collection)
-- [Portal](https://aievidencehub.org/lib)
 - [IRR Calculator](https://learning-data-insights.github.io/genai-irr-calculator/)
 - [triageQ](https://triageq.ld-insights.com)
 
@@ -73,7 +69,7 @@ Version numbers apply only to the **coding sheet** and its changelogs (see [`dat
 
 If you use this repository or its data, please cite:
 
-Whitmer, J., Andres, A., Kurimchak, M., Beiting-Parrish, M., Wong, A., Li, W., Choi, H., Steadman, C., White, A., & Nasiar, N. (2026). *GenAI Evidence Hub for Assessment* (Version 1.0.0) [Data set]. GitHub. https://github.com/learning-data-insights/GenAI-Evidence-Hub-for-Assessment
+Whitmer, J., Andres, A., Kurimchak, M., Beiting-Parrish, M., Wong, A., Li, W., Choi, H., Steadman, C., White, A., & Nasiar, N. (2026). *GenAI Evidence Hub for Assessment* (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24168291
 
 Machine-readable citation metadata is in `CITATION.cff`, which GitHub uses for its "Cite this repository" option.
 
