@@ -25,7 +25,7 @@ This repository houses the project's public deliverables: protocol documents, co
 
 | Folder | Contents | Status |
 |---|---|---|
-| [`docs/`](docs/) | Study workflow, selection criteria, paper flow diagram, training manual, codebook definitions, coding sheet templates, and changelogs; links to the OSF pre-registration | Partially published; training manual, codebook definitions, and paper flow diagram forthcoming |
+| [`docs/`](docs/) | Study workflow, selection criteria, paper flow diagram, training manual, codebook definitions, coding sheet templates, and changelogs; links to the OSF pre-registration | Partially published; codebook definitions and paper flow diagram forthcoming |
 | [`data/`](data/) | Coded datasets (paper level and research-question level), data dictionary and field lists, and the screening record of all identified papers | Partially published; paper-level coding available, others forthcoming |
 | [`apps/`](apps/) | triageQ (LLM paper selection tool) and the IRR Calculator, with white papers | Published; IRR Calculator white paper forthcoming |
 | [`reports/`](reports/) | Practitioner report, IRAISE short paper, and the overall synthesis report | Partially published; synthesis report forthcoming |
