@@ -12,8 +12,8 @@ Wong, A., Li, W., Andres, A., Beiting-Parrish, M., Whitmer, J., & Kurimchak, M. 
 
 | File | Description |
 |---|---|
-| Paper Selection Criteria *(forthcoming)* | Inclusion and exclusion rules applied during screening. |
-| Paper Counts Diagram *(forthcoming)* | Flow diagram of paper counts from identification through screening to inclusion. |
+| [`Paper Selection Criteria`](https://github.com/learning-data-insights/GenAI-Evidence-Hub-for-Assessment/blob/master/docs/Paper%20Selection%20Criteria.pdf) | Inclusion and exclusion rules applied during screening. |
+| [`Paper Counts Diagram`](https://github.com/learning-data-insights/GenAI-Evidence-Hub-for-Assessment/blob/master/docs/Paper%20Counts%20Diagram%20-%20Final.pdf) | Flow diagram of paper counts from identification through screening to inclusion. |
 | [`Training Manual and Coding Instructions`](https://doi.org/10.5281/zenodo.24543435) | Coding protocol and rubric used to train coders and apply codes. |
 | [`Taxonomy of Evaluation Methods`](Taxonomy%20of%20Evaluation%20Methods%20.pdf) | Codebook definitions for the evaluation methods coded across all domains. |
 | [`AIG Metric Category Definitions and Examples`](AIG%20Metric%20Category%20Definitions%20and%20Examples.pdf) | Codebook definitions and examples for automated item generation (AIG) metrics. |
