@@ -14,7 +14,7 @@ A human-in-the-loop LLM tool the team used to screen candidate papers against th
 A tool the team used to compute inter-rater reliability across coders and find disagreements before reconciliation.
 
 - **Tool:** https://learning-data-insights.github.io/genai-irr-calculator/
-- **White paper:** Forthcoming.
+- **White paper:** Kurimchak, M., Wong, A., Beiting-Parrish, M., Li, W., & Whitmer, J. (2026). The LDI GenAI IRR Calculator: A Browser-Based Inter-Rater Reliability Calculator for Systematic Literature Review Coding. Zenodo. https://doi.org/10.5281/zenodo.25306335
 
 ## Related resources
 
