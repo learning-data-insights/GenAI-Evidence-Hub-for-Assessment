@@ -6,9 +6,13 @@ This folder holds the data produced by the GenAI Evidence Hub for Assessment: th
 
 | Dataset | Description | Status |
 |---|---|---|
-| Screening record | Every paper identified during the search, with its screening decision against the selection criteria. | Forthcoming |
-| Paper-level coded dataset | Final coding with one row per included paper. Includes its own README. | Forthcoming |
-| Data dictionaries and field lists | One per coded dataset, describing each field and its allowed values. | Forthcoming |
+| Screening record | Every paper identified during the search, with its screening decision against the selection criteria. _Forthcoming_ |
+| Paper-level coded dataset | Final coding with one row per included paper. _Forthcoming_ |
+| [Automated Scoring README](https://github.com/learning-data-insights/GenAI-Evidence-Hub-for-Assessment/blob/master/data/AS_README.md) | Documentation for the GenAI Evidence Hub's Automated Scoring coding sheet workbook, covering its tabs, column layout, entry types, field definitions, and dropdown lists. |
+| [Automated Item Generation README](https://github.com/learning-data-insights/GenAI-Evidence-Hub-for-Assessment/blob/master/data/AIG_README.md) | Documentation for the GenAI Evidence Hub's Automated Item Generation coding sheet workbook, covering its tabs, column layout, entry types, field definitions, and dropdown lists. |
+| [Formative Feedback README](https://github.com/learning-data-insights/GenAI-Evidence-Hub-for-Assessment/blob/master/data/FF_README.md) | Documentation for the GenAI Evidence Hub's Formative Feedback coding sheet workbook, covering its tabs, column layout, entry types, field definitions, and dropdown lists. |
+| Data dictionaries and field lists | One per coded dataset, describing each field and its allowed values. _Forthcoming_ |
+
 
 ## How the data were produced
 
