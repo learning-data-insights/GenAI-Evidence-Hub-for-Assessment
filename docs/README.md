@@ -19,9 +19,11 @@ Wong, A., Li, W., Andres, A., Beiting-Parrish, M., Whitmer, J., & Kurimchak, M. 
 | [`AIG Metric Category Definitions and Examples`](AIG%20Metric%20Category%20Definitions%20and%20Examples.pdf) | Codebook definitions and examples for automated item generation (AIG) metrics. |
 | [`Feedback Metric Definitions`](Feedback%20Metric%20Definitions.pdf) | Codebook definitions for formative feedback (FF) metrics. |
 | [`Coding Spreadsheet Template (AS)`](coding%20spreadsheet%20template%20(AS).xlsx) | Coding template for automated scoring (AS) papers. |
+| [`AS Coding Sheet Changelog`](https://github.com/learning-data-insights/GenAI-Evidence-Hub-for-Assessment/blob/master/docs/AS%20Coding%20Sheet%20Changelog.MD) | Log of changes to the Automated Scoring coding sheet. |
 | [`Coding Spreadsheet Template (AIG)`](coding%20spreadsheet%20template%20(AIG).xlsx) | Coding template for automated item generation (AIG) papers. |
+| [`AIG Coding Sheet Changelog`](https://github.com/learning-data-insights/GenAI-Evidence-Hub-for-Assessment/blob/master/docs/AIG%20Coding%20Sheet%20Changelog.md) | Log of changes to the Automated Item Generation coding sheet. |
 | [`Coding Spreadsheet Template (FF)`](coding%20spreadsheet%20template%20(FF).xlsx) | Coding template for formative feedback (FF) papers. |
-| [`Coding Sheet Changelogs`](Coding%20Sheet%20Changelogs.pdf) | Log of changes to the coding sheets. |
+| [`FF Coding Sheet Changelog`](https://github.com/learning-data-insights/GenAI-Evidence-Hub-for-Assessment/blob/master/docs/FF%20Coding%20Sheet%20Changelog.md) | Log of changes to the Formative Feedback coding sheet. |
 | [`GenAI Workflow Process`](GenAI%20-%20Workflow%20Process.pdf) | End-to-end study workflow, from search through synthesis. |
 
 ## How these documents fit with the rest of the repository
