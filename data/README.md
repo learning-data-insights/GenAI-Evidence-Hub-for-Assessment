@@ -7,8 +7,7 @@ This folder holds the data produced by the GenAI Evidence Hub for Assessment: th
 | Dataset | Description | Status |
 |---|---|---|
 | Screening record | Every paper identified during the search, with its screening decision against the selection criteria. | Forthcoming |
-| Paper-level coded dataset | Final coding with one row per included paper. Includes its own README. | Published |
-| Research-question-level coded dataset ([`coding-sheet/`](coding-sheet/)) | Final coding with one row per research question within each included paper. | Forthcoming |
+| Paper-level coded dataset | Final coding with one row per included paper. Includes its own README. | Forthcoming |
 | Data dictionaries and field lists | One per coded dataset, describing each field and its allowed values. | Forthcoming |
 
 ## How the data were produced
