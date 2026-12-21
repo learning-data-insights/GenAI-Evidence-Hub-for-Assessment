@@ -1,3 +1,8 @@
+# Data
+
+This folder holds the coded data from the GenAI Evidence Hub for Assessment, a structured literature review of how researchers evaluate generative AI in educational assessment. It covers 252 papers in three domains: automated scoring (AS), automated item generation (AIG), and formative feedback (FF).
+
+## Datasets
 Each domain has two CSV files containing the same coding in different layouts.
 
 | Domain | Papers | Research questions | Analysis version | Database version | Data dictionary |
