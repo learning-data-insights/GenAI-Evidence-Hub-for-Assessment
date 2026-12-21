@@ -6,11 +6,11 @@ Our initial search identified 3,390 records, which we screened by title and abst
 
 ## What's in the dataset
 
-| Domain | Papers | Research questions | Rows in Analysis version |
-|---|---|---|---|
-| Automated scoring (AS) | 109 | 175 | 323 |
-| Automated item generation (AIG) | 93 | 115 | 360 |
-| Formative feedback (FF) | 52 | 58 | 186 |
+| Domain | Papers | Research questions |
+|---|---|---|
+| Automated scoring (AS) | 109 | 175 |
+| Automated item generation (AIG) | 93 | 115 | 
+| Formative feedback (FF) | 52 | 58 | 
 
 ## Using the data
 
