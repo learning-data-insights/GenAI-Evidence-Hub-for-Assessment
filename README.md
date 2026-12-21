@@ -74,21 +74,21 @@ Whitmer, J., Andres, A., Kurimchak, M., Beiting-Parrish, M., Wong, A., Li, W., C
 Machine-readable citation metadata is in `CITATION.cff`, which GitHub uses for its "Cite this repository" option.
 
 ## Author Contributions
-
+ 
 Contributions follow the [CRediT (Contributor Roles Taxonomy)](https://credit.niso.org/).
-
+ 
 | Author | CRediT roles |
 |---|---|
-| John Whitmer | Conceptualization, Supervision, Project Administration, Funding Acquisition, Investigation, Data Curation, Writing – Review & Editing |
-| Alexis Andres | Methodology, Software, Data Curation, Formal Analysis, Investigation, Visualization, Writing – Original Draft, Writing – Review & Editing, Supervision |
-| Melanie Kurimchak | Project Administration, Resources, Formal Analysis, Visualization, Methodology, Writing – Original Draft, Writing – Review & Editing |
-| Magdalen Beiting-Parrish | Methodology, Investigation, Data Curation, Validation, Supervision, Writing – Original Draft |
-| Aaron Wong | Investigation, Data Curation, Methodology, Validation, Supervision |
-| Warren Li | Investigation, Data Curation, Validation |
-| Heeryung Choi | Investigation, Data Curation, Validation |
-| Christopher Steadman | Investigation, Data Curation, Validation |
-| Alexander White | Investigation, Data Curation, Validation |
-| Nidhi Nasiar | Investigation, Data Curation, Validation |
+| [John Whitmer](https://orcid.org/0000-0002-3622-9822) | Conceptualization, Supervision, Project Administration, Funding Acquisition, Investigation, Data Curation, Writing – Review & Editing |
+| [Alexis Andres](https://orcid.org/0000-0001-7509-1574) | Methodology, Software, Data Curation, Formal Analysis, Investigation, Visualization, Writing – Original Draft, Writing – Review & Editing, Supervision |
+| [Melanie Kurimchak](https://orcid.org/0009-0003-9000-299X) | Project Administration, Resources, Formal Analysis, Visualization, Methodology, Writing – Original Draft, Writing – Review & Editing |
+| [Magdalen Beiting-Parrish](https://orcid.org/0000-0002-3998-8672) | Methodology, Investigation, Data Curation, Validation, Supervision, Writing – Original Draft |
+| [Aaron Wong](https://orcid.org/0000-0001-5611-3213) | Investigation, Data Curation, Methodology, Validation, Supervision |
+| [Warren Li](https://orcid.org/0000-0003-3120-7728) | Investigation, Data Curation, Validation |
+| [Heeryung Choi](https://orcid.org/0000-0001-8955-8905) | Investigation, Data Curation, Validation |
+| [Christopher Steadman](https://orcid.org/0009-0003-8506-9049) | Investigation, Data Curation, Validation |
+| [Alexander White](https://orcid.org/0009-0004-1505-2193) | Investigation, Data Curation, Validation |
+| [Nidhi Nasiar](https://orcid.org/0009-0006-7063-5433) | Investigation, Data Curation, Validation |
 
 ## License
 
