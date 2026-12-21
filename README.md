@@ -24,7 +24,7 @@ Each domain has two CSV files containing the same coding in different layouts.
 
 - **Analysis version:** numeric codes, one row per research question and metric. Best for statistical analysis.
 - **Database version:** readable labels, one row per research question, with paper titles, authors, and abstracts. Best for browsing and lookup.
-**Rows are not papers.** A paper can have several research questions, and a question can have several metrics. To count papers, count unique values of `PaperID` (Analysis version) or `Paper ID` (Database version).
+- **Rows are not papers.** A paper can have several research questions, and a question can have several metrics. To count papers, count unique values of `PaperID` (Analysis version) or `Paper ID` (Database version).
 
 
 ## Find what you need
