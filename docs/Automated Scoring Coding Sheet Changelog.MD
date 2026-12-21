@@ -1,6 +1,7 @@
 # Automated Scoring Coding Sheet Changelog
 
-Nov 18, 2026 | Author: Aaron Wong, University of Minnesota | Contributor: Melanie Kurimchak, Learning Data Insights
+Nov 18, 2026 | Author: Aaron Wong, University of Minnesota | Contributor: Melanie Kurimchak, Learning Data Insights |
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.en)
 
 The GenAI Evidence Hub is a structured literature review of evaluation methods and results from research using Generative AI in automated scoring, item generation, and formative feedback. The Hub includes a paper repository ([aievidencehub.org/lib](https://aievidencehub.org/lib)), research analysis (Major Findings DOI URL), and underlying coded dataset and research materials ([doi.org/10.5281/zenodo.24168291](https://doi.org/10.5281/zenodo.24168291)). Feedback is welcome at [learningdatainsights.com/contact-us](https://www.learningdatainsights.com/contact-us).
 
