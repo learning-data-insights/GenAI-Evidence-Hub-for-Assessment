@@ -12,18 +12,15 @@ Wong, A., Li, W., Andres, A., Beiting-Parrish, M., Whitmer, J., & Kurimchak, M. 
 
 | File | Description |
 |---|---|
-| [`Paper Selection Criteria`](https://github.com/learning-data-insights/GenAI-Evidence-Hub-for-Assessment/blob/master/docs/Paper%20Selection%20Criteria.pdf) | Inclusion and exclusion rules applied during screening. |
+| [`Paper Selection Criteria`](https://github.com/learning-data-insights/GenAI-Evidence-Hub-for-Assessment/blob/master/docs/Paper%20Selection%20Criteria.md) | Inclusion and exclusion rules applied during screening. |
 | [`Paper Counts Diagram`](https://github.com/learning-data-insights/GenAI-Evidence-Hub-for-Assessment/blob/master/docs/Paper%20Counts%20Diagram%20-%20Final.pdf) | Flow diagram of paper counts from identification through screening to inclusion. |
 | [`Training Manual and Coding Instructions`](https://doi.org/10.5281/zenodo.24543435) | Coding protocol and rubric used to train coders and apply codes. |
 | [`Taxonomy of Evaluation Methods`](https://github.com/learning-data-insights/GenAI-Evidence-Hub-for-Assessment/blob/master/docs/Taxonomy%20of%20Popular%20GAI%20Evaluation%20Metrics%20and%20Tools.md) | Codebook definitions for the evaluation methods coded across all domains. |
 | [`AIG Metric Category Definitions and Examples`](https://github.com/learning-data-insights/GenAI-Evidence-Hub-for-Assessment/blob/master/docs/AIG%20Metric%20Category%20Definitions%20and%20Examples.md) | Codebook definitions and examples for automated item generation (AIG) metrics. |
 | [`Feedback Metric Definitions`](https://github.com/learning-data-insights/GenAI-Evidence-Hub-for-Assessment/blob/master/docs/Feedback%20Metric%20Definitions.md) | Codebook definitions for formative feedback (FF) metrics. |
-| [`Coding Spreadsheet Template (AS)`](coding%20spreadsheet%20template%20(AS).xlsx) | Coding template for automated scoring (AS) papers. |
-| [`AS Coding Sheet Changelog`](https://github.com/learning-data-insights/GenAI-Evidence-Hub-for-Assessment/blob/master/docs/AS%20Coding%20Sheet%20Changelog.MD) | Log of changes to the Automated Scoring coding sheet. |
-| [`Coding Spreadsheet Template (AIG)`](coding%20spreadsheet%20template%20(AIG).xlsx) | Coding template for automated item generation (AIG) papers. |
-| [`AIG Coding Sheet Changelog`](https://github.com/learning-data-insights/GenAI-Evidence-Hub-for-Assessment/blob/master/docs/AIG%20Coding%20Sheet%20Changelog.md) | Log of changes to the Automated Item Generation coding sheet. |
-| [`Coding Spreadsheet Template (FF)`](coding%20spreadsheet%20template%20(FF).xlsx) | Coding template for formative feedback (FF) papers. |
-| [`FF Coding Sheet Changelog`](https://github.com/learning-data-insights/GenAI-Evidence-Hub-for-Assessment/blob/master/docs/FF%20Coding%20Sheet%20Changelog.md) | Log of changes to the Formative Feedback coding sheet. |
+| [`Coding Spreadsheet Template (AS)`](coding%20spreadsheet%20template%20(AS).xlsx)<br>[`AS Coding Sheet Changelog`](https://github.com/learning-data-insights/GenAI-Evidence-Hub-for-Assessment/blob/master/docs/AS%20Coding%20Sheet%20Changelog.MD)<br>[`AS README`](https://github.com/learning-data-insights/GenAI-Evidence-Hub-for-Assessment/blob/master/docs/AS_README.md) | Automated scoring (AS) coding sheet: the coding template, the log of changes to it, and a README describing its layout and fields. |
+| [`Coding Spreadsheet Template (AIG)`](coding%20spreadsheet%20template%20(AIG).xlsx)<br>[`AIG Coding Sheet Changelog`](https://github.com/learning-data-insights/GenAI-Evidence-Hub-for-Assessment/blob/master/docs/AIG%20Coding%20Sheet%20Changelog.md)<br>[`AIG README`](https://github.com/learning-data-insights/GenAI-Evidence-Hub-for-Assessment/blob/master/docs/AIG_README.md) | Automated item generation (AIG) coding sheet: the coding template, the log of changes to it, and a README describing its layout and fields. |
+| [`Coding Spreadsheet Template (FF)`](coding%20spreadsheet%20template%20(FF).xlsx)<br>[`FF Coding Sheet Changelog`](https://github.com/learning-data-insights/GenAI-Evidence-Hub-for-Assessment/blob/master/docs/FF%20Coding%20Sheet%20Changelog.md)<br>[`FF README`](https://github.com/learning-data-insights/GenAI-Evidence-Hub-for-Assessment/blob/master/docs/FF_README.md) | Formative feedback (FF) coding sheet: the coding template, the log of changes to it, and a README describing its layout and fields. |
 | [`GenAI Workflow Process`](GenAI%20-%20Workflow%20Process.pdf) | End-to-end study workflow, from search through synthesis. |
 
 ## How these documents fit with the rest of the repository
