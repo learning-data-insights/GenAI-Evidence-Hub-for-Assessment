@@ -4,8 +4,8 @@ This folder holds the data produced by the GenAI Evidence Hub for Assessment: th
 
 ## Contents
 
-| Dataset | Description | Status |
-|---|---|---|
+| Dataset | Description |
+|---|---|
 | Screening record | Every paper identified during the search, with its screening decision against the selection criteria. _Forthcoming_ |
 | Paper-level coded dataset | Final coding with one row per included paper. _Forthcoming_ |
 | [Automated Scoring README](https://github.com/learning-data-insights/GenAI-Evidence-Hub-for-Assessment/blob/master/data/AS_README.md) | Documentation for the GenAI Evidence Hub's Automated Scoring coding sheet workbook, covering its tabs, column layout, entry types, field definitions, and dropdown lists. |
