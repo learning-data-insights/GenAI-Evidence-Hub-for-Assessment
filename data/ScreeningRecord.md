@@ -4,7 +4,7 @@ November 20, 2026 | Author: Maggie Beiting-Parrish
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.en)
 
-The GenAI Evidence Hub is a structured literature review of evaluation methods and results from research using Generative AI in automated scoring, item generation, and formative feedback. The Hub includes a paper repository (https://aievidencehub.org/lib), research analysis (Major Findings DOI URL), and underlying coded dataset and research materials (https://doi.org/10.5281/zenodo.24168291). Feedback is welcome at https://www.learningdatainsights.com/contact-us.
+The GenAI Evidence Hub is a structured literature review of evaluation methods and results from research using Generative AI in automated scoring, item generation, and formative feedback. The Hub includes a paper repository (https://aievidencehub.org/lib), research analysis (Major Findings DOI URL), and underlying coded dataset (https://doi.org/10.5281/zenodo.25529319) and research materials (https://doi.org/10.5281/zenodo.24168291). Feedback is welcome at https://www.learningdatainsights.com/contact-us.
 
 This document tracks every paper assigned for review, the coding round it was assigned in, and where it stands. The Detailed Paper Counts tab has one row per paper. Each row gives the round (Rounds 1 to 23, starting September 2025), the domain (AS = automated scoring, AIG = automated item generation, FF = formative feedback), the domain source, the date assigned, the coders assigned, and notes. Three columns show status: Reject?, Assigned?, and Coded? (1 = yes, 0 = no).
 

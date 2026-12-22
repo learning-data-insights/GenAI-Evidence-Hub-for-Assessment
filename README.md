@@ -55,7 +55,7 @@ Only the coding sheets have version histories. See the changelogs for [scoring](
 
 If you use this repository or its data, please cite:
 
-> Whitmer, J., Andres, A., Kurimchak, M., Beiting-Parrish, M., Wong, A., Li, W., Choi, H., Steadman, C., White, A., & Nasiar, N. (2026). *GenAI Evidence Hub for Assessment* (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24168291
+> Wong, A., Beiting-Parrish, M., Andres, A., Choi, H., Steadman, C., White, A., Nasiar, N., Li, W., Kurimchak, M., & Whitmer, J. (2026). *GenAI Evidence Hub for Assessment* (Version v1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25529319
 
 You can also use GitHub's "Cite this repository" button, which reads from [`CITATION.cff`](CITATION.cff).
 

@@ -2,7 +2,7 @@
 
 Sep 24, 2026 | Author: Melanie Kurimchak | Contributors: John Whitmer | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.en)
 
-The GenAI Evidence Hub is a structured literature review of evaluation methods and results from research using Generative AI in automated scoring, item generation, and formative feedback. The Hub includes a paper repository ([https://aievidencehub.org/lib](https://aievidencehub.org/lib)), research analysis (Major Findings DOI URL), and underlying coded dataset and research materials ([https://doi.org/10.5281/zenodo.24168291](https://doi.org/10.5281/zenodo.24168291)). Feedback is welcome at [https://www.learningdatainsights.com/contact-us](https://www.learningdatainsights.com/contact-us).
+The GenAI Evidence Hub is a structured literature review of evaluation methods and results from research using Generative AI in automated scoring, item generation, and formative feedback. The Hub includes a paper repository ([https://aievidencehub.org/lib](https://aievidencehub.org/lib)), research analysis (Major Findings DOI URL), and underlying coded dataset ([https://doi.org/10.5281/zenodo.25529319](https://doi.org/10.5281/zenodo.25529319)) and research materials ([https://doi.org/10.5281/zenodo.24168291](https://doi.org/10.5281/zenodo.24168291)). Feedback is welcome at [https://www.learningdatainsights.com/contact-us](https://www.learningdatainsights.com/contact-us).
 
 This document provides the plain-text version of the triageQ criteria profile developed during the initial stages of the project and included in the repository as an example ([genai-evidence-hub-profile.json](https://github.com/learning-data-insights/triageQ/blob/main/criteria-profiles/genai-evidence-hub-profile.json)).
 

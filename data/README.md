@@ -47,7 +47,7 @@ Changes to the coding sheets after pre-registration are logged in the changelogs
 
 If you use these data, please cite:
 
-> Whitmer, J., Andres, A., Kurimchak, M., Beiting-Parrish, M., Wong, A., Li, W., Choi, H., Steadman, C., White, A., & Nasiar, N. (2026). *GenAI Evidence Hub for Assessment* (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24168291
+> Wong, A., Beiting-Parrish, M., Andres, A., Choi, H., Steadman, C., White, A., Nasiar, N., Li, W., Kurimchak, M., & Whitmer, J. (2026). *GenAI Evidence Hub for Assessment* (Version v1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25529319
 
 Unless a file says otherwise, data in this folder are released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
