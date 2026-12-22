@@ -2,7 +2,7 @@
 
 How do researchers evaluate generative AI in educational assessment? The GenAI Evidence Hub is a structured literature review of research on three uses: automated scoring, item generation, and formative feedback.
 
-Our initial search identified 3,390 records, which we screened by title and abstract. The final dataset contains 252 coded papers. This repository holds the coded data, codebooks, study protocol, and links to our tools and reports. The full synthesis report is forthcoming
+Our initial search identified 3,390 records, which we screened by title and abstract. The final dataset contains 252 coded papers. This repository holds the codebooks, study protocol, and links to the [coded data](https://doi.org/10.5281/zenodo.25529319), our tools, and reports. The full synthesis report is forthcoming
 
 ## What's in the dataset
 
@@ -14,13 +14,7 @@ Our initial search identified 3,390 records, which we screened by title and abst
 
 ## Using the data
 
-Each domain has two CSV files containing the same coding in different layouts.
-
-| Domain | Analysis version | Database version | Data dictionary (Analysis version) |
-|---|---|---|---|
-| Automated scoring | [CSV](data/Final%20coding%20%28AS%29%20-%20Analysis%20version.csv) | [CSV](data/Final%20coding%20%28AS%29%20-%20Database%20version.csv) | [Fields](data/AS%20ReadMe%20%28Analysis%20version%29.md) |
-| Item generation | [CSV](data/Final%20coding%20%28AIG%29%20-%20Analysis%20version.csv) | [CSV](data/Final%20coding%20%28AIG%29%20-%20Database%20version.csv) | [Fields](data/AIG%20ReadMe%20%28Analysis%20version%29.md) |
-| Formative feedback | [CSV](data/Final%20coding%20%28FF%29%20-%20Analysis%20version.csv) | [CSV](data/Final%20coding%20%28FF%29%20-%20Database%20version.csv) | [Fields](data/FF%20ReadMe%20%28Analysis%20version%29.md) |
+Download the data from Zenodo: [https://doi.org/10.5281/zenodo.25529319](https://doi.org/10.5281/zenodo.25529319). Each domain has two CSV files containing the same coding in different layouts, plus a data dictionary for the Analysis version.
 
 - **Analysis version:** numeric codes, one row per research question and metric. Best for statistical analysis.
 - **Database version:** readable labels, one row per research question, with paper titles, authors, and abstracts. Best for browsing and lookup.

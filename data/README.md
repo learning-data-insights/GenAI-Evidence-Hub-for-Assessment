@@ -1,15 +1,15 @@
 # Data
 
-This folder holds the coded data from the GenAI Evidence Hub for Assessment, a structured literature review of how researchers evaluate generative AI in educational assessment. It covers 252 papers in three domains: automated scoring (AS), automated item generation (AIG), and formative feedback (FF).
+This folder holds the screening record for the GenAI Evidence Hub for Assessment, a structured literature review of how researchers evaluate generative AI in educational assessment. It covers 252 papers in three domains: automated scoring (AS), automated item generation (AIG), and formative feedback (FF).
 
 ## Datasets
-Each domain has two CSV files containing the same coding in different layouts.
+The coded data and data dictionaries are on Zenodo: [https://doi.org/10.5281/zenodo.25529319](https://doi.org/10.5281/zenodo.25529319). Each domain has two CSV files containing the same coding in different layouts.
 
-| Domain | Papers | Research questions | Analysis version | Database version | Data dictionary |
-|---|---|---|---|---|---|
-| Automated scoring (AS) | 109 | 175 | [CSV](Final%20coding%20%28AS%29%20-%20Analysis%20version.csv) (323 rows) | [CSV](Final%20coding%20%28AS%29%20-%20Database%20version.csv) | [Fields](AS%20ReadMe%20%28Analysis%20version%29.md) |
-| Automated item generation (AIG) | 93 | 115 | [CSV](Final%20coding%20%28AIG%29%20-%20Analysis%20version.csv) (360 rows) | [CSV](Final%20coding%20%28AIG%29%20-%20Database%20version.csv) | [Fields](AIG%20ReadMe%20%28Analysis%20version%29.md) |
-| Formative feedback (FF) | 52 | 58 | [CSV](Final%20coding%20%28FF%29%20-%20Analysis%20version.csv) (186 rows) | [CSV](Final%20coding%20%28FF%29%20-%20Database%20version.csv) | [Fields](FF%20ReadMe%20%28Analysis%20version%29.md) |
+| Domain | Papers | Research questions | Analysis version rows |
+|---|---|---|---|
+| Automated scoring (AS) | 109 | 175 | 323 |
+| Automated item generation (AIG) | 93 | 115 | 360 |
+| Formative feedback (FF) | 52 | 58 | 186 |
 
 Two papers are coded in two domains each, so the domain counts add up to 254 rather than 252.
 
