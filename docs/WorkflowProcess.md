@@ -4,7 +4,7 @@ Sep 24, 2026 | Author: Alexis Andres | Contributors: Melanie Kurimchak, Aaron Wo
 
 Claude (Sonnet 5.5) was used to create the workflow diagram based on author-provided information. All content was reviewed and edited by the author and contributor(s).
 
-The GenAI Evidence Hub is a structured literature review of evaluation methods and results from research using  Generative AI in automated scoring, item generation, and formative feedback.  The Hub includes a paper repository (https://aievidencehub.org/lib), research analysis (Major Findings DOI), and underlying coded dataset (https://doi.org/10.5281/zenodo.25529319) and research materials (https://doi.org/10.5281/zenodo.24168291). Feedback is welcome at https://www.learningdatainsights.com/contact-us.  
+The GenAI Evidence Hub is a structured literature review of evaluation methods and results from research using  Generative AI in automated scoring, item generation, and formative feedback.  The Hub includes a paper repository (https://aievidencehub.org/lib), research analysis (https://doi.org/10.5281/zenodo.25529719), and underlying coded dataset (https://doi.org/10.5281/zenodo.25529319) and research materials (https://doi.org/10.5281/zenodo.24168291). Feedback is welcome at https://www.learningdatainsights.com/contact-us.  
 
 This page summarizes how papers move from search to the published dataset and links to the documents that define each step.
 
