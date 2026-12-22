@@ -22,8 +22,6 @@ Exclude if:
 * The research uses only traditional or discriminative ML (SVM, Random Forest, KNN, logistic regression, XGBoost, CNN/RNN without a generative LLM component)
 * GenAI is mentioned only in the literature review and not actually used in the study
 
-Note: the study must have been conducted after 2020.
-
 ## Criteria 2: Relevant Assessment / Use Case Domain
 
 Research must directly perform one or more of the domains below using GenAI. Discussing or mentioning a domain is not sufficient. The GenAI system must execute the task.
