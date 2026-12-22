@@ -1,6 +1,6 @@
 # Formative Feedback Coding Sheet Template
 
-The GenAI Evidence Hub is a structured literature review of evaluation methods and results from research using Generative AI in automated scoring, item generation, and formative feedback. The Hub includes a paper repository (https://aievidencehub.org/lib), research analysis (Major Findings DOI URL), and underlying coded dataset (https://doi.org/10.5281/zenodo.25529319) and research materials (https://doi.org/10.5281/zenodo.24168291). Feedback is welcome at https://www.learningdatainsights.com/contact-us.
+The GenAI Evidence Hub is a structured literature review of evaluation methods and results from research using Generative AI in automated scoring, item generation, and formative feedback. The Hub includes a paper repository (https://aievidencehub.org/lib), research analysis (https://doi.org/10.5281/zenodo.25529719), and underlying coded dataset (https://doi.org/10.5281/zenodo.25529319) and research materials (https://doi.org/10.5281/zenodo.24168291). Feedback is welcome at https://www.learningdatainsights.com/contact-us.
 
 This document is the README for the formative feedback coding sheet template, the workbook reviewers use to extract and classify information from studies that evaluate generative AI for **formative feedback**: a model giving students or teachers feedback intended to improve their knowledge, skills, or abilities. It describes the workbook's tabs, column layout, entry types, field definitions, and dropdown lists.
 
