@@ -17,5 +17,6 @@ Li, W., Kurimchak, M., Andres, A., & Whitmer, J. (2026). *Evaluating the landsca
 ## Related resources
 
 - Study protocol, training manual, and codebook definitions: [`docs/`](../docs/)
-- Coded datasets and screening record: [`data/`](../data/)
+- Coded datasets: [Zenodo](https://doi.org/10.5281/zenodo.25529319)
+- Screening record: [`data/`](../data/)
 - triageQ and IRR Calculator tools, with their white papers: [`apps/`](../apps/)

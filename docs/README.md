@@ -26,6 +26,6 @@ Wong, A., Li, W., Andres, A., Beiting-Parrish, M., Whitmer, J., & Kurimchak, M. 
 ## How these documents fit with the rest of the repository
 
 - **Screening.** Candidate papers were screened against the selection criteria, and the Paper Counts Diagram summarizes the results. The full screening record is in [`data/`](../data/).
-- **Coding.** Included papers were coded with the training manual, codebook definitions, and templates in this folder. The coded data, data dictionary, and field lists are in [`data/`](../data/).
+- **Coding.** Included papers were coded with the training manual, codebook definitions, and templates in this folder. The coded data, data dictionary, and field lists are on [Zenodo](https://doi.org/10.5281/zenodo.25529319).
 - **Tools.** The LLM paper selection tool (triageQ) and the IRR Calculator, with their white papers, are in [`apps/`](../apps/).
 - **Reports.** Reports and papers drawing on the coded data are in [`reports/`](../reports/).
